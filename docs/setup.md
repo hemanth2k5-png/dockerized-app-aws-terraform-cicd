@@ -39,7 +39,7 @@ terraform apply
 terraform output -raw github_deploy_role_arn
 ```
 
-Set `aws_region` explicitly, because the variable's default is a different region. Read the plan before you apply: the stack has no NAT gateway, load balancer or database, so stop if you see one.
+Read the plan before you apply: the stack has no NAT gateway, load balancer or database, so stop if you see one.
 
 **3. Add two repository secrets** under Settings, Secrets and variables, Actions: `AWS_ROLE_ARN` (the deploy role ARN from step 2) and `AWS_PLAN_ROLE_ARN` (the plan role ARN from step 1).
 
